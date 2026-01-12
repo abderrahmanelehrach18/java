@@ -1,0 +1,5 @@
+Java est un langage de programmation orienté objet.
+Les streams permettent de manipuler des collections de manière déclarative.
+L'apprentissage automatique est une branche de l'intelligence artificielle.
+OpenAI développe des modèles de langage avancés.
+Une pomme est un fruit.
